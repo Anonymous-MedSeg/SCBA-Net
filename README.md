@@ -1,2 +1,3 @@
 # SCBA-Net
-Official implementation of the proposed method.
+
+The code will be made publicly available upon acceptance.
